@@ -1,4 +1,6 @@
-from django.urls import path, include
+"""Rutas (URLs) de la app sensores."""
+
+#from django.urls import path, include
 from rest_framework.routers import DefaultRouter
 from .views import SensorView
 

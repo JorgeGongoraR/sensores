@@ -1,0 +1,115 @@
+# ===========================
+# Python / Django
+# ===========================
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Django artifacts
+db.sqlite3
+*.sqlite3
+/staticfiles/
+/media/
+/local_settings.py
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+*.ini
+*.cfg
+
+# ===========================
+# Node / React (client)
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+
+# Common build outputs
+build/
+dist/
+coverage/
+
+# Vite / Next / misc caches
+.vite/
+.cache/
+.next/
+out/
+
+# If client is in a subfolder (e.g., client/)
+client/node_modules/
+client/build/
+client/dist/
+client/coverage/
+client/.vite/
+client/.cache/
+client/.next/
+client/out/
+
+# ===========================
+# Tooling / Quality
+# ===========================
+# SonarQube / SonarScanner
+.sonar/
+.scannerwork/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# ===========================
+# Observability / local data
+# ===========================
+# Prometheus / Grafana local volumes (present in this repo)
+data/
+
+# ===========================
+# OS / Editor
+# ===========================
+__MACOSX/
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===========================
+# Git (avoid nested repos accidentally committed)
+# ===========================
+.git/

@@ -1,3 +1,5 @@
+"""URL configuration for django_crud_api project."""
+
 from django.contrib import admin
 from django.urls import path, include
 from drf_spectacular.views import (
@@ -26,4 +28,5 @@ urlpatterns = [
         name="redoc",
     ),
     path("sensores/api/v1/", include("sensores.urls")),
+    path("", include("django_prometheus.urls")),
 ]
